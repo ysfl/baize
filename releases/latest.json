@@ -1,24 +1,24 @@
 {
-  "version": "0.3.11",
-  "tag": "v0.3.11",
-  "generatedAt": "2026-10-25T19:43:57Z",
-  "releasedAt": "2026-10-25T19:43:57Z",
-  "releaseUrl": "https://github.com/ysfl/baize/releases/tag/v0.3.11",
-  "assetManifestUrl": "https://github.com/ysfl/baize/releases/download/v0.3.11/release-assets.json",
-  "checksumsUrl": "https://github.com/ysfl/baize/releases/download/v0.3.11/SHA256SUMS",
+  "version": "0.3.12",
+  "tag": "v0.3.12",
+  "generatedAt": "2026-11-04T18:33:34Z",
+  "releasedAt": "2026-11-04T18:33:34Z",
+  "releaseUrl": "https://github.com/ysfl/baize/releases/tag/v0.3.12",
+  "assetManifestUrl": "https://github.com/ysfl/baize/releases/download/v0.3.12/release-assets.json",
+  "checksumsUrl": "https://github.com/ysfl/baize/releases/download/v0.3.12/SHA256SUMS",
   "components": {
     "server": {
-      "version": "0.3.11",
-      "image": "ghcr.io/ysfl/baize-server:0.3.11",
+      "version": "0.3.12",
+      "image": "ghcr.io/ysfl/baize-server:0.3.12",
       "digest": "sha256:2891563801db2a1d891804c747378adef7e9f2baa7088bd613342a2610fb041e",
       "images": {
-        "github": "ghcr.io/ysfl/baize-server:0.3.11",
-        "acr": "crpi-2k5j97zcnpyukrse.cn-hangzhou.personal.cr.aliyuncs.com/ysfl/baize-server:0.3.11"
+        "github": "ghcr.io/ysfl/baize-server:0.3.12",
+        "acr": "crpi-2k5j97zcnpyukrse.cn-hangzhou.personal.cr.aliyuncs.com/ysfl/baize-server:0.3.12"
       },
       "releaseNotes": "中心服务镜像已更新，安装和升级流程会自动使用对应版本。"
     },
     "agent": {
-      "version": "0.3.11",
+      "version": "0.3.12",
       "releaseNotes": "节点 Agent 发布包已更新，可在控制台按需升级被纳管主机。"
     },
     "web": {
@@ -35,10 +35,10 @@
   "changelog": [
     {
       "component": "system",
-      "version": "0.3.11",
-      "date": "2026-10-25",
-      "title": "Baize 0.3.11发布",
-      "summary": "修复部分问题，提升发布与升级稳定性。",
+      "version": "0.3.12",
+      "date": "2026-11-04",
+      "title": "Baize 0.3.12发布",
+      "summary": "网络入口数据治理收口：数据库占用大幅下降；全新安装与升级可靠性修复",
       "items": [
         "中心服务启动和升级时会自动完成所需数据结构更新。",
         "节点 Agent 发布包已更新，支持按平台选择对应版本。",
