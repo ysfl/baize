@@ -1,25 +1,25 @@
 {
   "schemaVersion": "baize.public-components.v1",
-  "version": "0.3.12",
-  "tag": "v0.3.12",
-  "generatedAt": "2026-11-04T18:33:34Z",
+  "version": "0.3.13",
+  "tag": "v0.3.13",
+  "generatedAt": "2026-12-29T18:09:34Z",
   "channel": "stable",
   "components": [
     {
       "id": "server",
       "name": "中心服务",
-      "version": "0.3.12",
-      "image": "ghcr.io/ysfl/baize-server:0.3.12",
-      "digest": "sha256:920eb0a18fe69e4d61795c70bdb14c751bd498304dd20359be866a3433d3c22a",
+      "version": "0.3.13",
+      "image": "ghcr.io/ysfl/baize-server:0.3.13",
+      "digest": "sha256:83c5f59ee1078b5473b45e2d6e4fad5bec45760ad5300753027a4ac9dd9401c0",
       "images": {
-        "github": "ghcr.io/ysfl/baize-server:0.3.12",
-        "acr": "crpi-2k5j97zcnpyukrse.cn-hangzhou.personal.cr.aliyuncs.com/ysfl/baize-server:0.3.12"
+        "github": "ghcr.io/ysfl/baize-server:0.3.13",
+        "acr": "crpi-2k5j97zcnpyukrse.cn-hangzhou.personal.cr.aliyuncs.com/ysfl/baize-server:0.3.13"
       }
     },
     {
       "id": "agent",
       "name": "节点 Agent",
-      "version": "0.3.12",
+      "version": "0.3.13",
       "targets": "x86_64-unknown-linux-musl,aarch64-unknown-linux-musl,x86_64-apple-darwin,aarch64-apple-darwin"
     },
     {

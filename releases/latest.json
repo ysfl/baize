@@ -1,24 +1,24 @@
 {
-  "version": "0.3.12",
-  "tag": "v0.3.12",
-  "generatedAt": "2026-11-04T18:33:34Z",
-  "releasedAt": "2026-11-04T18:33:34Z",
-  "releaseUrl": "https://github.com/ysfl/baize/releases/tag/v0.3.12",
-  "assetManifestUrl": "https://github.com/ysfl/baize/releases/download/v0.3.12/release-assets.json",
-  "checksumsUrl": "https://github.com/ysfl/baize/releases/download/v0.3.12/SHA256SUMS",
+  "version": "0.3.13",
+  "tag": "v0.3.13",
+  "generatedAt": "2026-12-29T18:09:34Z",
+  "releasedAt": "2026-12-29T18:09:34Z",
+  "releaseUrl": "https://github.com/ysfl/baize/releases/tag/v0.3.13",
+  "assetManifestUrl": "https://github.com/ysfl/baize/releases/download/v0.3.13/release-assets.json",
+  "checksumsUrl": "https://github.com/ysfl/baize/releases/download/v0.3.13/SHA256SUMS",
   "components": {
     "server": {
-      "version": "0.3.12",
-      "image": "ghcr.io/ysfl/baize-server:0.3.12",
-      "digest": "sha256:920eb0a18fe69e4d61795c70bdb14c751bd498304dd20359be866a3433d3c22a",
+      "version": "0.3.13",
+      "image": "ghcr.io/ysfl/baize-server:0.3.13",
+      "digest": "sha256:83c5f59ee1078b5473b45e2d6e4fad5bec45760ad5300753027a4ac9dd9401c0",
       "images": {
-        "github": "ghcr.io/ysfl/baize-server:0.3.12",
-        "acr": "crpi-2k5j97zcnpyukrse.cn-hangzhou.personal.cr.aliyuncs.com/ysfl/baize-server:0.3.12"
+        "github": "ghcr.io/ysfl/baize-server:0.3.13",
+        "acr": "crpi-2k5j97zcnpyukrse.cn-hangzhou.personal.cr.aliyuncs.com/ysfl/baize-server:0.3.13"
       },
       "releaseNotes": "中心服务镜像已更新，安装和升级流程会自动使用对应版本。"
     },
     "agent": {
-      "version": "0.3.12",
+      "version": "0.3.13",
       "releaseNotes": "节点 Agent 发布包已更新，可在控制台按需升级被纳管主机。"
     },
     "web": {
@@ -35,11 +35,13 @@
   "changelog": [
     {
       "component": "system",
-      "version": "0.3.12",
-      "date": "2026-11-04",
-      "title": "Baize 0.3.12发布",
-      "summary": "网络入口数据治理收口：数据库占用大幅下降；全新安装与升级可靠性修复",
+      "version": "0.3.13",
+      "date": "2026-12-29",
+      "title": "Baize 0.3.13发布",
+      "summary": "密钥轮换稳定性修复：刷新链路恢复 12 小时保鲜窗，修复同版本重签时缓存冲突导致授权刷新失败、写操作可能被锁定或复锁的问题；控制台保持 1.2.5 不变。",
       "items": [
+        "修复授权刷新未按 12 小时保鲜窗及时更新，导致写操作可能被重新锁定的问题。",
+        "修复同一版本重新签名时缓存冲突，导致授权刷新失败的问题。",
         "中心服务启动和升级时会自动完成所需数据结构更新。",
         "节点 Agent 发布包已更新，支持按平台选择对应版本。",
         "控制台镜像保持既有可用版本。"
